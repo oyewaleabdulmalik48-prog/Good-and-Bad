@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17132d"><meta name="description" content="Reflect on your year. Choose the good and bad, save your memories, and share your story.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Good & Bad — Your Year, Your Truth</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">G<span>&</span>B</span><span>GOOD <i>&</i> BAD</span></a><button id="savedNav" class="nav-btn">♡ Saved <b id="savedCount">0</b></button></header>
+<main id="home">
+<section class="hero"><div class="eyebrow">YOUR YEAR, YOUR STORY</div><h1>Every year has<br><em>two sides.</em></h1><p>Celebrate the good. Be honest about the bad. Your story is yours to tell.</p><div class="hero-actions"><button class="primary" id="startGood">Explore the good <span>↗</span></button><button class="secondary" id="startBad">Explore the bad <span>↗</span></button></div><div class="hero-note">A judgement-free space for reflection and growth.</div></section>
+<section class="section" id="choose"><div class="section-head"><div><div class="eyebrow">TAKE A MOMENT</div><h2>What happened this year?</h2></div><span class="year" id="year"></span></div>
+<div class="choice-grid"><button class="choice good" data-kind="good"><span class="choice-icon">✦</span><span><strong>The good things</strong><small>Things I'm proud of</small></span><span class="arrow">↗</span></button><button class="choice bad" data-kind="bad"><span class="choice-icon">☾</span><span><strong>The bad things</strong><small>Things I wish I did differently</small></span><span class="arrow">↗</span></button></div></section>
+<section class="section picker hidden" id="picker"><div class="section-head"><div><div class="eyebrow" id="pickerEyebrow">YOUR REFLECTION</div><h2 id="pickerTitle">Choose your moments</h2><p id="pickerSub">Select as many as you want.</p></div><button class="close" id="closePicker" aria-label="Close">×</button></div><div class="search-wrap"><span>⌕</span><input id="search" placeholder="Search or find a moment..."></div><div class="chips" id="chips"></div><div class="option-list" id="optionList"></div><div class="custom-row"><input id="customText" maxlength="100" placeholder="Add something of your own..."><button id="addCustom">Add</button></div><div class="selection-foot"><span id="selectedCount">0 selected</span><button class="primary" id="makePost">Continue <span>→</span></button></div></section>
+<section class="section hidden" id="composer"><div class="eyebrow">MAKE IT YOURS</div><h2>Your reflection</h2><div id="chosenItems" class="chosen-items"></div><label class="field-label" for="caption">Add a little more (optional)</label><textarea id="caption" rows="3" maxlength="500" placeholder="What did this teach you? Write a few words..."></textarea><label class="toggle"><input type="checkbox" id="publicPost"><span class="switch"></span><span><b>Share to community</b><small>Let others see this post. Leave off to keep it in your saved reflections.</small></span></label><button class="primary full" id="publish">Save reflection <span>✓</span></button></section>
+<section class="section" id="community"><div class="section-head"><div><div class="eyebrow">FROM THE HEART</div><h2>Community stories</h2><p>Reflections shared on this device.</p></div></div><div id="feed" class="feed"></div></section>
+<section class="section hidden" id="savedSection"><div class="section-head"><div><div class="eyebrow">YOUR PRIVATE SPACE</div><h2>Saved reflections</h2><p>Only stored in this browser on this device.</p></div><button class="close" id="closeSaved">×</button></div><div id="savedFeed" class="feed"></div></section>
+</main><footer><div class="brand-mark">G<span>&</span>B</div><p>Be honest with yourself. Be kind to yourself.</p><small>GOOD & BAD · A YEARLY REFLECTION SPACE</small></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
